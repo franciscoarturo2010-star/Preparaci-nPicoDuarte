@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173b35">
+<title>Preparación Pico Duarte · 14 días</title>
+<style>
+:root{--ink:#172b28;--muted:#657772;--green:#236b55;--mint:#e7f2ec;--paper:#f7f8f5;--line:#dce5df;--white:#fff;--orange:#d58a43;--shadow:0 12px 32px #18372b12}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}.wrap{max-width:1080px;margin:auto;padding:24px}.hero{background:linear-gradient(120deg,#143b34,#286c56);color:white;border-radius:26px;padding:32px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff22;border-radius:50%;right:-75px;top:-130px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:11px;font-weight:750;color:#bfe0ce}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:10px 0}.hero p{max-width:620px;color:#e0eee6;margin:12px 0 20px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid #ffffff40;border-radius:999px;padding:6px 11px;font-size:12px}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.nav a{color:var(--green);background:white;border:1px solid var(--line);padding:9px 14px;border-radius:999px;text-decoration:none;font-weight:650;font-size:13px}.section{margin:30px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section h2{font-size:25px;margin:0}.sub{color:var(--muted);margin:4px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat,.card,.day,.exercise,.tip{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:var(--shadow)}.stat strong{display:block;font-size:25px;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}.progress{height:9px;background:#e8eee9;border-radius:99px;overflow:hidden;margin:10px 0}.progress>i{display:block;height:100%;background:var(--green);width:0;transition:.25s}.week-title{font-size:17px;margin:22px 0 10px}.days{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.day{box-shadow:none;display:flex;gap:12px;align-items:flex-start}.day.done{border-color:#8dbba0;background:#f3faf5}.day-num{width:38px;height:38px;border-radius:12px;background:var(--mint);color:var(--green);font-weight:800;display:grid;place-items:center;flex:none}.day h3{font-size:15px;margin:0 0 3px}.day p{margin:0;color:var(--muted);font-size:12px}.day .tag{display:inline-block;margin-top:7px;font-size:11px;color:var(--green);font-weight:750}.day input{accent-color:var(--green);width:18px;height:18px;margin-left:auto;flex:none}.exercise-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.exercise{box-shadow:none;overflow:hidden}.art{height:145px;background:linear-gradient(145deg,#e8f2ec,#f5f7f3);border-radius:13px;display:grid;place-items:center;margin-bottom:12px}.art svg{width:100%;height:100%;max-width:240px}.exercise h3{margin:0;font-size:17px}.dose{color:var(--green);font-weight:750;font-size:13px;margin:3px 0 8px}.exercise p{color:var(--muted);font-size:13px;margin:0}.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.tip strong{display:block;margin-bottom:4px}.tip p{margin:0;color:var(--muted);font-size:13px}.tracker{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}.tracker-row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.tracker-row:last-child{border:0}.tracker-row label{flex:1}.tracker-row small{display:block;color:var(--muted)}.tracker-row input{width:19px;height:19px;accent-color:var(--green)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}button{border:0;border-radius:11px;padding:10px 14px;background:var(--green);color:white;font-weight:700;cursor:pointer}button.secondary{background:#edf3ef;color:var(--green)}button.danger{background:#fff0ed;color:#a34332}.note{font-size:12px;color:var(--muted);margin-top:12px}.warning{border-left:4px solid var(--orange);background:#fff8ef;padding:14px 16px;border-radius:10px;color:#604b34;font-size:13px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:650px){.wrap{padding:14px}.hero{padding:24px 20px}.stats{grid-template-columns:1fr 1fr}.days,.exercise-grid,.tips{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+ <div class="eyebrow">Plan personal · 14 días</div>
+ <h1>Rumbo al<br>Pico Duarte</h1>
+ <p>Una preparación progresiva para llegar con energía: fuerza de piernas, escaleras, estabilidad y recuperación. Marca cada sesión al terminarla.</p>
+ <div class="chips"><span class="chip">Ruta La Ciénaga</span><span class="chip">Entrenamiento en casa</span><span class="chip">Edificio de 5 pisos</span></div>
+</header>
+<nav class="nav"><a href="#agenda">Agenda</a><a href="#ejercicios">Ejercicios</a><a href="#consejos">Recomendaciones</a><a href="#seguimiento">Seguimiento</a></nav>
+
+<section class="section">
+ <div class="stats">
+  <div class="stat"><strong id="completed">0/13</strong><span>Sesiones registradas</span></div>
+  <div class="stat"><strong id="percent">0%</strong><span>Progreso del plan</span></div>
+  <div class="stat"><strong>14 días</strong><span>Preparación programada</span></div>
+ </div>
+ <div class="progress"><i id="bar"></i></div>
+</section>
+
+<section class="section" id="agenda">
+ <div class="section-head"><div><h2>Agenda de entrenamiento</h2><p class="sub">Marca una sesión cuando la hayas completado. El día 14 queda reservado para la excursión o el descanso.</p></div></div>
+ <h3 class="week-title">Semana 1 · Adaptación</h3>
+ <div class="days" id="week1"></div>
+ <h3 class="week-title">Semana 2 · Preparación final</h3>
+ <div class="days" id="week2"></div>
+</section>
+
+<section class="section" id="ejercicios">
+ <div class="section-head"><div><h2>Biblioteca de ejercicios</h2><p class="sub">Consulta la técnica y la dosis indicada en tu agenda.</p></div></div>
+ <div class="exercise-grid">
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="112" cy="25" r="11" fill="#d58a43" stroke="none"/><path d="M110 39L100 68 75 82M101 66L132 78 145 108M100 68L91 103 75 124M91 103L115 124"/></svg></div><h3>Sentadilla</h3><div class="dose">3 × 12 repeticiones</div><p>Pies aproximadamente al ancho de hombros. Lleva la cadera hacia atrás, flexiona las rodillas con control y vuelve a subir sin rebotes.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><circle cx="107" cy="24" r="11" fill="#d58a43" stroke="none"/><path d="M107 39L105 72 75 105M105 72L140 91 157 121M105 72L125 105 122 128M75 105L53 125"/></svg></div><h3>Zancada hacia atrás</h3><div class="dose">2 × 10 por pierna</div><p>Da un paso hacia atrás, flexiona ambas rodillas dentro de un rango cómodo y regresa empujando con el pie delantero. Alterna lados.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><circle cx="48" cy="87" r="10" fill="#d58a43" stroke="none"/><path d="M59 88L94 70 132 74 165 98M94 70L105 105 144 110M165 98L181 112"/></svg></div><h3>Puente de glúteos</h3><div class="dose">3 × 15 repeticiones</div><p>Boca arriba, rodillas flexionadas y pies apoyados. Eleva la cadera hasta alinear hombros, cadera y rodillas; baja lentamente.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><circle cx="108" cy="22" r="10" fill="#d58a43" stroke="none"/><path d="M108 34L108 82M108 52L79 68M108 52L136 68M108 82L88 112M108 82L128 112M88 112L88 122M128 112L128 122"/></svg></div><h3>Elevación de talones</h3><div class="dose">3 × 15 repeticiones</div><p>De pie, con apoyo cercano para equilibrarte, eleva los talones y baja despacio. Evita balancearte.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><path d="M38 116H182"/><circle cx="105" cy="29" r="10" fill="#d58a43" stroke="none"/><path d="M105 42L105 82 75 92 55 116M105 82L135 92 155 116"/></svg></div><h3>Sentadilla en pared</h3><div class="dose">2 × 20 segundos</div><p>Apoya la espalda en una pared y deslízate un poco hacia abajo. Mantén una posición cómoda, sin forzar las rodillas.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><path d="M42 105L178 105"/><circle cx="105" cy="48" r="10" fill="#d58a43" stroke="none"/><path d="M105 60L105 91M105 68L75 85M105 68L135 85M105 91L83 105M105 91L127 105"/></svg></div><h3>Plancha</h3><div class="dose">2 × 25 segundos</div><p>Apoya antebrazos y pies. Mantén el cuerpo alineado y respira con normalidad. Detente si pierdes la postura.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><circle cx="110" cy="30" r="10" fill="#d58a43" stroke="none"/><path d="M105 42L91 75 60 92M91 75L125 81 153 60M91 75L75 111M125 81L139 110"/></svg></div><h3>Bird dog</h3><div class="dose">2 × 10 por lado</div><p>En cuatro apoyos, extiende brazo y pierna contrarios sin girar el tronco. Regresa y alterna lentamente.</p></article>
+  <article class="exercise"><div class="art"><svg viewBox="0 0 220 145" fill="none" stroke="#236b55" stroke-width="6" stroke-linecap="round"><circle cx="108" cy="24" r="10" fill="#d58a43" stroke="none"/><path d="M108 36L108 82 108 120M108 52L78 70M108 52L139 67M108 82L82 101 65 116M108 82L135 94 155 83"/></svg></div><h3>Equilibrio a una pierna</h3><div class="dose">2 × 30 segundos por lado</div><p>De pie junto a una pared o apoyo estable, levanta un pie y mantén la postura. Cambia de lado sin cerrar los ojos.</p></article>
+ </div>
+</section>
+
+<section class="section" id="consejos">
+ <div class="section-head"><div><h2>Recomendaciones</h2><p class="sub">Pequeños hábitos que también forman parte de la preparación.</p></div></div>
+ <div class="tips">
+  <div class="tip"><strong>💧 Hidratación</strong><p>Bebe agua regularmente durante el día y lleva agua en tus caminatas. Ajusta la cantidad al calor y al esfuerzo.</p></div>
+  <div class="tip"><strong>🥗 Alimentación</strong><p>Come suficiente y de forma variada. Incluye carbohidratos, proteínas, frutas y vegetales. No hagas dietas restrictivas.</p></div>
+  <div class="tip"><strong>😴 Descanso</strong><p>Procura dormir entre 8 y 10 horas. La recuperación es parte del entrenamiento.</p></div>
+  <div class="tip"><strong>🥾 Calzado y mochila</strong><p>Prueba con anticipación el calzado y la mochila de la excursión. Evita estrenar botas el día de la salida.</p></div>
+  <div class="tip"><strong>⛰️ Ritmo de montaña</strong><p>Empieza despacio, haz pausas y conserva energía. En una excursión de varios días, no conviene competir por velocidad.</p></div>
+  <div class="tip"><strong>🛑 Escucha tu cuerpo</strong><p>Dolor articular, mareos o agotamiento inusual son señales para detenerte y avisar a un adulto.</p></div>
+ </div>
+ <p class="warning"><strong>Seguridad:</strong> sube las escaleras caminando, baja despacio y usa el pasamanos. No hagas carreras ni cargues peso adicional en las escaleras. Si un ejercicio causa dolor, suspéndelo. Este plan no sustituye la orientación de un profesional de salud o entrenador que pueda evaluarte presencialmente.</p>
+</section>
+
+<section class="section" id="seguimiento">
+ <div class="section-head"><div><h2>Mi seguimiento</h2><p class="sub">Tu progreso se guarda automáticamente en este navegador.</p></div></div>
+ <div class="tracker">
+  <div id="trackerList"></div>
+  <div class="actions"><button class="secondary" id="export">Exportar progreso</button><button class="danger" id="reset">Borrar progreso</button></div>
+  <p class="note" id="saveStatus">Guardado local activado.</p>
+  <p class="note">Nota: los datos permanecen en el almacenamiento local de este navegador y dispositivo. Si borras los datos del navegador, usas otro dispositivo o abres el archivo en otro navegador, el progreso no se sincroniza automáticamente. Usa «Exportar progreso» para conservar una copia.</p>
+ </div>
+</section>
+<div class="footer">Preparación Pico Duarte · Plan orientativo de 14 días</div>
+</div>
+<script>
+const sessions=[
+["Día 1","Fuerza de piernas","30 min","Sentadillas 3×12 · Zancadas atrás 2×10 por pierna · Puente 3×15 · Talones 3×15 · Pared 2×20 s"],
+["Día 2","Escaleras","20 min","3–4 ascensos de 5 pisos a ritmo cómodo; baja despacio y descansa entre ascensos."],
+["Día 3","Estabilidad y abdomen","20 min","Plancha 2×25 s · Bird dog 2×10 por lado · Equilibrio 2×30 s por pierna · Dead bug 2×10 por lado."],
+["Día 4","Fuerza de piernas","30 min","Repite la sesión del día 1, con técnica controlada."],
+["Día 5","Recuperación activa","15–20 min","Caminata suave y movilidad de tobillos, caderas y hombros."],
+["Día 6","Escaleras","25 min","4–5 ascensos de 5 pisos si te sientes cómodo; sin correr ni añadir peso."],
+["Día 7","Descanso completo","—","Recuperación. No hace falta compensar sesiones pendientes."],
+["Día 8","Fuerza de piernas","30 min","Repite la sesión de fuerza, sin aumentar la carga si hay fatiga."],
+["Día 9","Escaleras","25–30 min","4–5 ascensos a ritmo conversacional, descansando según necesidad."],
+["Día 10","Estabilidad y abdomen","20 min","Plancha 2×25 s · Bird dog 2×10 · Equilibrio 2×30 s · Dead bug 2×10."],
+["Día 11","Fuerza moderada","25 min","Sentadillas 2×10 · Zancadas 2×8 por pierna · Puente 2×12 · Talones 2×12."],
+["Día 12","Escaleras suaves","15–20 min","2–3 ascensos cómodos. Termina sintiéndote fresco, no agotado."],
+["Día 13","Descanso completo","—","Prepara el equipo y prioriza dormir bien."],
+["Día 14","Excursión o descanso","—","Si la salida comienza hoy, sigue las indicaciones del guía. Si no, descansa."]
+];
+const KEY="picoDuarte14Progress_v1";
+let state=JSON.parse(localStorage.getItem(KEY)||'{"done":[],"notes":{}}');
+function save(){localStorage.setItem(KEY,JSON.stringify(state));document.getElementById("saveStatus").textContent="Guardado automáticamente · "+new Date().toLocaleString("es-DO");renderProgress()}
+function renderAgenda(){
+ const make=(start,end,target)=>{const el=document.getElementById(target);el.innerHTML="";sessions.slice(start,end).forEach((s,i)=>{let idx=start+i;let card=document.createElement("article");card.className="day"+(state.done.includes(idx)?" done":"");card.innerHTML=`<div class="day-num">${idx+1}</div><div><h3>${s[0]} · ${s[1]}</h3><p>${s[3]}</p><span class="tag">${s[2]}</span></div><input type="checkbox" aria-label="Marcar ${s[0]} completado" ${state.done.includes(idx)?"checked":""}>`;card.querySelector("input").addEventListener("change",e=>{state.done=e.target.checked?[...state.done,idx]:state.done.filter(x=>x!==idx);save();renderAgenda()});el.appendChild(card)})};
+ make(0,7,"week1");make(7,14,"week2");
+}
+function renderProgress(){
+ document.getElementById("completed").textContent=state.done.length+"/14";
+ document.getElementById("percent").textContent=Math.round(state.done.length/14*100)+"%";
+ document.getElementById("bar").style.width=(state.done.length/14*100)+"%";
+ const list=document.getElementById("trackerList");list.innerHTML="";
+ sessions.forEach((s,i)=>{let row=document.createElement("div");row.className="tracker-row";row.innerHTML=`<label><strong>${s[0]} · ${s[1]}</strong><small>${s[2]}</small></label><input type="checkbox" aria-label="Registrar ${s[0]}" ${state.done.includes(i)?"checked":""}>`;row.querySelector("input").addEventListener("change",e=>{state.done=e.target.checked?[...state.done,i]:state.done.filter(x=>x!==i);save();renderAgenda()});list.appendChild(row)});
+}
+document.getElementById("export").onclick=()=>{const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),sessions,progress:state},null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="mi-progreso-pico-duarte.json";a.click();URL.revokeObjectURL(a.href)};
+document.getElementById("reset").onclick=()=>{if(confirm("¿Seguro que quieres borrar todo tu progreso guardado? Esta acción no se puede deshacer.")){state={done:[],notes:{}};save();renderAgenda()}};
+renderAgenda();renderProgress();
+</script>
+</body></html>
